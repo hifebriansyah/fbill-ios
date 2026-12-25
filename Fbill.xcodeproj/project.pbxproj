@@ -1,0 +1,112 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		26B2AF59D8A298CE9CADA0AF /* Fbill.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fbill.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DD904B7A3392E2057C3A6A5C = {isa = PBXFileSystemSynchronizedBuildFileExceptionSet; membershipExceptions = (Info.plist, ); target = A43D16043895D00DE312F311; };
+		16159891D5F03EE2CAC13749 /* Fbill */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (DD904B7A3392E2057C3A6A5C, ); path = Fbill; sourceTree = "<group>"; };
+		4491016E4A3D407D38B0422C = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		3790819622FEA523B76C3E36 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		19F1647CDBC93FA377265360 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		A43D16043895D00DE312F311 /* Fbill */ = {isa = PBXNativeTarget; buildConfigurationList = 89264D587C0EEE7534411D17; buildPhases = (4491016E4A3D407D38B0422C, 3790819622FEA523B76C3E36, 19F1647CDBC93FA377265360, ); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (16159891D5F03EE2CAC13749, ); name = Fbill; productName = Fbill; productReference = 26B2AF59D8A298CE9CADA0AF; productType = "com.apple.product-type.application"; };
+		BD8145647C625FDCCE0DA60C /* FbillTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FbillTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DE65F0F3684B1C289EA93C2 /* FbillTests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = FbillTests; sourceTree = "<group>"; };
+		0AD1AC3DDC754376CDB4FD4A = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		CB153F5632F535AEF4625E10 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		58AE0B7C64D440DB21ABF98C = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		5C7E5373897EA1086C6FEB90 /* FbillTests */ = {isa = PBXNativeTarget; buildConfigurationList = 9691C2C6E0BF704309316A9A; buildPhases = (0AD1AC3DDC754376CDB4FD4A, CB153F5632F535AEF4625E10, 58AE0B7C64D440DB21ABF98C, ); buildRules = (); dependencies = (FB66D889EF0D8A9D7C6FC0A9, ); fileSystemSynchronizedGroups = (1DE65F0F3684B1C289EA93C2, ); name = FbillTests; productName = FbillTests; productReference = BD8145647C625FDCCE0DA60C; productType = "com.apple.product-type.bundle.unit-test"; };
+		12E8F6B86ABB3E4BF92FB375 = {isa = PBXContainerItemProxy; containerPortal = EA0834DC57DB4419ADAE1F8C; proxyType = 1; remoteGlobalIDString = A43D16043895D00DE312F311; remoteInfo = app; };
+		FB66D889EF0D8A9D7C6FC0A9 = {isa = PBXTargetDependency; target = A43D16043895D00DE312F311; targetProxy = 12E8F6B86ABB3E4BF92FB375; };
+		C7E76D73D517579E2B092693 = {isa = PBXGroup; children = (26B2AF59D8A298CE9CADA0AF, BD8145647C625FDCCE0DA60C, ); name = Products; sourceTree = "<group>"; };
+		878DC91178BFD182E0D1D6C6 = {isa = PBXGroup; children = (16159891D5F03EE2CAC13749, 1DE65F0F3684B1C289EA93C2, C7E76D73D517579E2B092693, ); sourceTree = "<group>"; };
+		EA0834DC57DB4419ADAE1F8C = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1620; }; buildConfigurationList = 947A4EBA61CD206310A623C8; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = 878DC91178BFD182E0D1D6C6; minimizedProjectReferenceProxies = 1; preferredProjectObjectVersion = 77; productRefGroup = C7E76D73D517579E2B092693; projectDirPath = ""; projectRoot = ""; targets = (A43D16043895D00DE312F311, 5C7E5373897EA1086C6FEB90, ); };
+		018DB91F2D7DC53BE7611C02 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			CLANG_ENABLE_MODULES = YES;
+			COPY_PHASE_STRIP = NO;
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			MARKETING_VERSION = 1.0;
+			ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SDKROOT = iphoneos;
+			SWIFT_VERSION = 6.0;
+			TARGETED_DEVICE_FAMILY = "1,2";
+			GENERATE_INFOPLIST_FILE = YES;
+			GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+			DEBUG_INFORMATION_FORMAT = dwarf;
+			ENABLE_TESTABILITY = YES;
+			ONLY_ACTIVE_ARCH = YES;
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			GCC_OPTIMIZATION_LEVEL = 0;
+		}; name = Debug; };
+		1B9E1284A8B0A4F5AAAB83F3 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			CLANG_ENABLE_MODULES = YES;
+			COPY_PHASE_STRIP = NO;
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			MARKETING_VERSION = 1.0;
+			ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SDKROOT = iphoneos;
+			SWIFT_VERSION = 6.0;
+			TARGETED_DEVICE_FAMILY = "1,2";
+			GENERATE_INFOPLIST_FILE = YES;
+			GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+			DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			SWIFT_COMPILATION_MODE = wholemodule;
+			VALIDATE_PRODUCT = YES;
+		}; name = Release; };
+		947A4EBA61CD206310A623C8 = {isa = XCConfigurationList; buildConfigurations = (018DB91F2D7DC53BE7611C02, 1B9E1284A8B0A4F5AAAB83F3, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		B68432D0F227FC16C98C9A22 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			PRODUCT_BUNDLE_IDENTIFIER = id.situs.fbill;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+			INFOPLIST_FILE = Fbill/Info.plist;
+			INFOPLIST_KEY_CFBundleDisplayName = fbill;
+			INFOPLIST_KEY_NSCameraUsageDescription = "To take a photo of a bill.";
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+			INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+			INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+		}; name = Debug; };
+		3127F78F0A275DDD3758E68F /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			PRODUCT_BUNDLE_IDENTIFIER = id.situs.fbill;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+			INFOPLIST_FILE = Fbill/Info.plist;
+			INFOPLIST_KEY_CFBundleDisplayName = fbill;
+			INFOPLIST_KEY_NSCameraUsageDescription = "To take a photo of a bill.";
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+			INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.finance";
+			INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+		}; name = Release; };
+		89264D587C0EEE7534411D17 = {isa = XCConfigurationList; buildConfigurations = (B68432D0F227FC16C98C9A22, 3127F78F0A275DDD3758E68F, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		56B958FFAA526FF0E8D6382C /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			BUNDLE_LOADER = "$(TEST_HOST)";
+			TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fbill.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fbill";
+			PRODUCT_BUNDLE_IDENTIFIER = id.situs.fbill.tests;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+		}; name = Debug; };
+		E22D536A92645B598DFCEDFA /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			BUNDLE_LOADER = "$(TEST_HOST)";
+			TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fbill.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fbill";
+			PRODUCT_BUNDLE_IDENTIFIER = id.situs.fbill.tests;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+		}; name = Release; };
+		9691C2C6E0BF704309316A9A = {isa = XCConfigurationList; buildConfigurations = (56B958FFAA526FF0E8D6382C, E22D536A92645B598DFCEDFA, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = EA0834DC57DB4419ADAE1F8C;
+}
